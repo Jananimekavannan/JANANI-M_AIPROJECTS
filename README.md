@@ -42,7 +42,7 @@ Results
 
 The model successfully learns the pattern in the dataset and predicts the class of new data points.
 The notebook also shows the accuracy, loss, confusion matrix, ROC-AUC score, and decision boundary.
-
+------------------------------------------------------------------------
 CNN project
 
 Cat vs Dog Image Classification
@@ -99,3 +99,57 @@ Author
 Janani M
 B.Tech Artificial Intelligence and Data Science  
 KalaignarKarunanidhi Institute of Technology, Coimbatore
+------------------------------------------------------------------------
+Transformer-Based Next-Token Prediction and Text Generation
+
+About the Project
+This project uses a Transformer-based language model to predict the next token in a sequence and generate text based on a given prompt.
+I built the model using TensorFlow and Keras with a custom text corpus related to Artificial Intelligence, Machine Learning, and Deep Learning.
+
+Technologies Used
+- Python
+- TensorFlow / Keras
+- NumPy
+- Matplotlib
+- Scikit-learn
+
+What I Did
+- Prepared and preprocessed the text dataset.
+- Created a vocabulary and tokenized the text.
+- Generated input and target sequences.
+- Implemented token and positional embeddings.
+- Built a Transformer block with causal self-attention.
+- Trained the model to predict the next token.
+- Evaluated performance using loss, accuracy, and perplexity.
+- Generated text using a given prompt.
+
+Model
+Text Input
+|
+Tokenization and Embedding
+|
+Positional Embedding
+|
+Causal Self-Attention
+|
+Transformer Block
+|
+Dense Layer
+|
+Next-Token Prediction
+
+Model Configuration
+Embedding Dimension: 64  
+Feed-Forward Dimension: 128  
+Optimizer: Adam  
+Loss: Sparse Categorical Cross-Entropy  
+Batch Size: 32  
+Epochs: Up to 30
+
+Result
+The model can predict the next token based on the input sequence and generate text one token at a time. It also provides training visualizations and evaluation metrics.
+
+Author
+Janani M  
+B.Tech Artificial Intelligence and Data Science  
+Kalaignar Karunanidhi Institute of Technology, Coimbatore
